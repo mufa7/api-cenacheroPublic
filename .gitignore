@@ -1,0 +1,16 @@
+# Vendor
+/vendor/
+
+# Symfony cache
+/var/
+
+# dotenv local env vars
+.env.local
+
+# JWT keys
+/config/jwt/
+
+# IDE files
+/.idea/
+/.vscode/
+.DS_Store

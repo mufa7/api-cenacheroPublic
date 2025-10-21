@@ -1,0 +1,17 @@
+# Imagen base ligera con Node.js
+FROM node:18-alpine
+
+# Directorio de trabajo dentro del contenedor
+WORKDIR /app
+
+# Copia los archivos compilados del frontend
+COPY ./frontend/dist/ ./
+
+# Instala http-server para servir los archivos estáticos
+RUN npm install -g http-server
+
+# Expone el puerto 80
+EXPOSE 80
+
+# Comando para iniciar el servidor
+CMD ["http-server", "-p", "80"]
